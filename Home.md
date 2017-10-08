@@ -1,1 +1,1 @@
-Welcome to the CryptolatorBot wiki!
+Welcome to the CryptosightBot wiki!
